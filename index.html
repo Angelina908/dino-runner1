@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Динозаврик — Kenney Platformer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Динозаврик</h1>
+      <p class="hint">↑ / Пробел — прыжок · ↓ — пригнуться · провалы — перепрыгни · R — заново</p>
+    </header>
+    <div class="game-layout">
+      <div class="game-area">
+        <canvas id="game" width="960" height="400" aria-label="Беги, перепрыгивай препятствия и ямы"></canvas>
+        <p id="loading">Загрузка графики…</p>
+      </div>
+
+      <aside class="sidebar" id="sidebar">
+        <div class="panel rank-panel">
+          <div class="panel-header">РЕЙТИНГ</div>
+          <div class="rank-display">
+            <img id="rank-img" src="assets/kenney/ranks/PNG/Default size/Gold/rank000.png" alt="Rank" class="rank-icon" />
+            <div class="rank-info">
+              <span class="rank-title" id="rank-title">Новичок</span>
+              <span class="rank-score-label">Рекорд: <strong id="sidebar-best">0</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel locations-panel">
+          <div class="panel-header">ЛОКАЦИИ</div>
+          <ul class="location-list" id="location-list"></ul>
+        </div>
+
+        <div class="panel shop-panel">
+          <div class="panel-header">МАГАЗИН</div>
+          <div class="coin-display">
+            <span class="coin-icon">$</span>
+            <span id="sidebar-coins">0</span>
+          </div>
+          <div class="skin-list" id="skin-list"></div>
+        </div>
+      </aside>
+    </div>
+
+    <p class="credit">Графика: <a href="https://kenney.nl" target="_blank" rel="noreferrer">Kenney</a></p>
+  </div>
+  <script src="atlas.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
